@@ -1,0 +1,9 @@
+from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin
+from .models import User, CandidateProfile, RecruiterProfile
+
+admin.site.register(User, UserAdmin)
+admin.site.register(CandidateProfile)
+admin.site.register(RecruiterProfile)
+
+# Register your models here.
